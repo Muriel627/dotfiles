@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-01T08:00:09.257-00:00",
+	"CreationDate" : "2026-12-02T08:00:08.880-00:00",
 	"Sources" : 
 	[
 		{
@@ -136,7 +136,7 @@
 				},
 				{
 					"PackageIdentifier" : "Google.Chrome.EXE",
-					"Version" : "158.0.8127.88"
+					"Version" : "158.0.8127.89"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.Edge",
