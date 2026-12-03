@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-02T08:00:08.880-00:00",
+	"CreationDate" : "2026-12-03T08:00:10.678-00:00",
 	"Sources" : 
 	[
 		{
@@ -132,11 +132,11 @@
 				},
 				{
 					"PackageIdentifier" : "Brave.Brave",
-					"Version" : "158.1.100.59"
+					"Version" : "158.1.100.62"
 				},
 				{
 					"PackageIdentifier" : "Google.Chrome.EXE",
-					"Version" : "158.0.8127.89"
+					"Version" : "158.0.8127.107"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.Edge",
