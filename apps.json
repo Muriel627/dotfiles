@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-04T08:00:10.406-00:00",
+	"CreationDate" : "2026-12-06T08:00:09.891-00:00",
 	"Sources" : 
 	[
 		{
@@ -136,11 +136,11 @@
 				},
 				{
 					"PackageIdentifier" : "Google.Chrome.EXE",
-					"Version" : "158.0.8127.107"
+					"Version" : "158.0.8127.108"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.Edge",
-					"Version" : "158.0.4370.45"
+					"Version" : "158.0.4370.61"
 				},
 				{
 					"PackageIdentifier" : "Posit.RStudio",
@@ -276,7 +276,7 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.365Copilot",
-					"Version" : "158.0.4370.45"
+					"Version" : "158.0.4370.61"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.DotNet.Native.Runtime",
