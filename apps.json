@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-06T08:00:09.891-00:00",
+	"CreationDate" : "2026-12-07T08:00:08.259-00:00",
 	"Sources" : 
 	[
 		{
@@ -372,7 +372,7 @@
 				},
 				{
 					"PackageIdentifier" : "XPDBZ4MPRKNN30",
-					"Version" : "140.0.6074.73"
+					"Version" : "141.0.6089.56"
 				},
 				{
 					"PackageIdentifier" : "XP99J3KP4XZ4VV",
