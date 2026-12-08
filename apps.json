@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-07T08:00:08.259-00:00",
+	"CreationDate" : "2026-12-08T08:00:10.433-00:00",
 	"Sources" : 
 	[
 		{
@@ -236,7 +236,7 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.OneDrive",
-					"Version" : "26.212.1029.0006"
+					"Version" : "26.213.1101.0009"
 				},
 				{
 					"PackageIdentifier" : "Obsidian.Obsidian",
