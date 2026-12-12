@@ -1,290 +1,174 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-08T08:00:10.433-00:00",
+	"CreationDate" : "2026-12-12T08:00:09.807-00:00",
 	"Sources" : 
 	[
 		{
 			"Packages" : 
 			[
 				{
+					"PackageIdentifier" : "Anki.Anki",
+					"Version" : "26.9.3"
+				},
+				{
 					"PackageIdentifier" : "Bitdefender.Bitdefender",
 					"Version" : "27.1.1.53"
 				},
 				{
-					"PackageIdentifier" : "JetBrains.CLion",
-					"Version" : "2025.3.3"
+					"PackageIdentifier" : "Brave.Brave",
+					"Version" : "159.1.101.63"
 				},
 				{
 					"PackageIdentifier" : "CPUID.CPU-Z",
 					"Version" : "2.18"
 				},
 				{
-					"PackageIdentifier" : "Docker.DockerDesktop",
-					"Version" : "4.61.0"
-				},
-				{
-					"PackageIdentifier" : "Git.Git",
-					"Version" : "2.44.0"
-				},
-				{
-					"PackageIdentifier" : "JetBrains.IntelliJIDEA",
-					"Version" : "2025.3.2"
-				},
-				{
-					"PackageIdentifier" : "JetBrains.Rider",
-					"Version" : "2025.3.3"
-				},
-				{
-					"PackageIdentifier" : "Muse.MuseHub",
-					"Version" : "2.6.5.2120"
-				},
-				{
-					"PackageIdentifier" : "Cyanfish.NAPS2",
-					"Version" : "8.2.1"
-				},
-				{
-					"PackageIdentifier" : "Notepad++.Notepad++",
-					"Version" : "8.9.2"
-				},
-				{
-					"PackageIdentifier" : "JetBrains.PyCharm",
-					"Version" : "2025.3.2.1"
-				},
-				{
-					"PackageIdentifier" : "RProject.R",
-					"Version" : "4.5.2"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.msodbcsql.17",
-					"Version" : "17.10.6.1"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2010.x64",
-					"Version" : "10.0.40219"
-				},
-				{
-					"PackageIdentifier" : "Oracle.JDK.17",
-					"Version" : "17.0.12.0"
-				},
-				{
-					"PackageIdentifier" : "ESET.Nod32",
-					"Version" : "20.0.7.0"
-				},
-				{
-					"PackageIdentifier" : "Oracle.MySQL",
-					"Version" : "9.1.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.SQLServer.OLEDBDriver.18",
-					"Version" : "18.7.4.0"
-				},
-				{
-					"PackageIdentifier" : "OpenJS.NodeJS.24",
-					"Version" : "24.14.0"
-				},
-				{
-					"PackageIdentifier" : "Oracle.MySQLWorkbench",
-					"Version" : "< 26.10.0.1"
-				},
-				{
-					"PackageIdentifier" : "Musescore.Musescore",
-					"Version" : "4.5.2.251141402"
-				},
-				{
-					"PackageIdentifier" : "Anki.Anki",
-					"Version" : "26.9.3"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.msmpi",
-					"Version" : "10.1.12498.52"
-				},
-				{
-					"PackageIdentifier" : "Oracle.JDK.25",
-					"Version" : "25.0.5.0"
-				},
-				{
-					"PackageIdentifier" : "logisim-evolution.logisim-evolution",
-					"Version" : "4.1.0"
-				},
-				{
-					"PackageIdentifier" : "Nvidia.PhysX",
-					"Version" : "9.23.1019"
-				},
-				{
-					"PackageIdentifier" : "EclipseAdoptium.Temurin.21.JDK",
-					"Version" : "21.0.6.7"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.WebDeploy",
-					"Version" : "10.0.9419"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.GameInput",
-					"Version" : "4.0.306.0"
-				},
-				{
-					"PackageIdentifier" : "Veeam.VeeamAgent",
-					"Version" : "13.0.1.1009"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.SQLServer.OLEDBDriver.19",
-					"Version" : "19.4.1.0"
-				},
-				{
-					"PackageIdentifier" : "Brave.Brave",
-					"Version" : "158.1.100.62"
-				},
-				{
-					"PackageIdentifier" : "Google.Chrome.EXE",
-					"Version" : "158.0.8127.108"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.Edge",
-					"Version" : "158.0.4370.61"
-				},
-				{
-					"PackageIdentifier" : "Posit.RStudio",
-					"Version" : "2026.01.1+403"
-				},
-				{
-					"PackageIdentifier" : "WiresharkFoundation.Wireshark",
-					"Version" : "4.6.8"
-				},
-				{
-					"PackageIdentifier" : "aSc.aScTimeTables",
-					"Version" : "2020"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VisualStudio.Community",
-					"Version" : "18.10.3"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.DotNet.AspNetCore.8",
-					"Version" : "8.0.34"
-				},
-				{
-					"PackageIdentifier" : "Intel.IntelDriverAndSupportAssistant",
-					"Version" : "26.2.0.7"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2013.x64",
-					"Version" : "12.0.40664.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.DotNet.DesktopRuntime.6",
-					"Version" : "6.0.36"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x86",
-					"Version" : "14.50.35719.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.DotNet.Runtime.6",
-					"Version" : "6.0.36"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.DotNet.SDK.10",
-					"Version" : "10.0.404"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2012.x86",
-					"Version" : "11.0.61030.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.PowerBI",
-					"Version" : "2.150.2455.0"
-				},
-				{
-					"PackageIdentifier" : "EpicGames.EpicOnlineServices",
-					"Version" : "2.0.44.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.DotNet.DesktopRuntime.8",
-					"Version" : "8.0.34"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2013.x86",
-					"Version" : "12.0.40664.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2010.x86",
-					"Version" : "10.0.40219"
-				},
-				{
-					"PackageIdentifier" : "EpicGames.EpicGamesLauncher",
-					"Version" : "1.3.93.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.DotNet.Runtime.8",
-					"Version" : "8.0.34"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x64",
-					"Version" : "14.51.36231.0"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.SQLServerManagementStudio",
-					"Version" : "20.2.1"
-				},
-				{
-					"PackageIdentifier" : "Google.Antigravity",
-					"Version" : "2.31.1"
-				},
-				{
-					"PackageIdentifier" : "GitHub.GitHubDesktop",
-					"Version" : "3.5.5"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.OneDrive",
-					"Version" : "26.213.1101.0009"
-				},
-				{
-					"PackageIdentifier" : "Obsidian.Obsidian",
-					"Version" : "1.11.7"
-				},
-				{
-					"PackageIdentifier" : "Roblox.Roblox",
-					"Version" : "Unknown"
-				},
-				{
-					"PackageIdentifier" : "Ollama.Ollama",
-					"Version" : "0.40.17"
-				},
-				{
-					"PackageIdentifier" : "Microsoft.VisualStudioCode",
-					"Version" : "1.147.0"
-				},
-				{
-					"PackageIdentifier" : "Google.AntigravityIDE",
-					"Version" : "2.6.0"
+					"PackageIdentifier" : "Canonical.Ubuntu",
+					"Version" : "2604.1.75.0"
 				},
 				{
 					"PackageIdentifier" : "Canonical.Ubuntu.2204",
 					"Version" : "2204.5.10021.0"
 				},
 				{
-					"PackageIdentifier" : "Canonical.Ubuntu",
-					"Version" : "2604.1.75.0"
+					"PackageIdentifier" : "Cyanfish.NAPS2",
+					"Version" : "8.2.1"
+				},
+				{
+					"PackageIdentifier" : "Docker.DockerDesktop",
+					"Version" : "4.61.0"
+				},
+				{
+					"PackageIdentifier" : "ESET.Nod32",
+					"Version" : "20.0.7.0"
+				},
+				{
+					"PackageIdentifier" : "EclipseAdoptium.Temurin.21.JDK",
+					"Version" : "21.0.6.7"
+				},
+				{
+					"PackageIdentifier" : "EpicGames.EpicGamesLauncher",
+					"Version" : "1.3.93.0"
+				},
+				{
+					"PackageIdentifier" : "EpicGames.EpicOnlineServices",
+					"Version" : "2.0.44.0"
+				},
+				{
+					"PackageIdentifier" : "Git.Git",
+					"Version" : "2.44.0"
+				},
+				{
+					"PackageIdentifier" : "GitHub.GitHubDesktop",
+					"Version" : "3.5.5"
+				},
+				{
+					"PackageIdentifier" : "Google.Antigravity",
+					"Version" : "2.31.1"
+				},
+				{
+					"PackageIdentifier" : "Google.AntigravityIDE",
+					"Version" : "2.6.0"
+				},
+				{
+					"PackageIdentifier" : "Google.Chrome.EXE",
+					"Version" : "158.0.8127.108"
+				},
+				{
+					"PackageIdentifier" : "Intel.IntelDriverAndSupportAssistant",
+					"Version" : "26.2.0.7"
+				},
+				{
+					"PackageIdentifier" : "JanDeDobbeleer.OhMyPosh",
+					"Version" : "29.4.1.0"
+				},
+				{
+					"PackageIdentifier" : "JetBrains.CLion",
+					"Version" : "2025.3.3"
+				},
+				{
+					"PackageIdentifier" : "JetBrains.IntelliJIDEA",
+					"Version" : "2025.3.2"
+				},
+				{
+					"PackageIdentifier" : "JetBrains.PyCharm",
+					"Version" : "2025.3.2.1"
+				},
+				{
+					"PackageIdentifier" : "JetBrains.Rider",
+					"Version" : "2025.3.3"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.365Copilot",
+					"Version" : "159.0.4402.55"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.AppInstaller",
-					"Version" : "1.29.380.0"
+					"Version" : "1.30.320.0"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.DirectX",
 					"Version" : "9.29.1974.0"
 				},
 				{
-					"PackageIdentifier" : "Microsoft.365Copilot",
-					"Version" : "158.0.4370.61"
+					"PackageIdentifier" : "Microsoft.DotNet.AspNetCore.8",
+					"Version" : "8.0.34"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.DesktopRuntime.6",
+					"Version" : "6.0.36"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.DesktopRuntime.8",
+					"Version" : "8.0.34"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.DotNet.Native.Runtime",
 					"Version" : "2.2.28604.0"
 				},
 				{
+					"PackageIdentifier" : "Microsoft.DotNet.Runtime.6",
+					"Version" : "6.0.36"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.Runtime.8",
+					"Version" : "8.0.34"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.DotNet.SDK.10",
+					"Version" : "10.0.405"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.Edge",
+					"Version" : "159.0.4402.55"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.GameInput",
+					"Version" : "4.0.306.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.OneDrive",
+					"Version" : "26.213.1101.0009"
+				},
+				{
 					"PackageIdentifier" : "Microsoft.Outlook",
 					"Version" : "1.2026.521.100"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.PowerBI",
+					"Version" : "2.150.2455.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.SQLServer.OLEDBDriver.18",
+					"Version" : "18.7.4.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.SQLServer.OLEDBDriver.19",
+					"Version" : "19.4.1.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.SQLServerManagementStudio",
+					"Version" : "20.2.1"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.UI.Xaml.2.6",
@@ -299,12 +183,52 @@
 					"Version" : "8.2511.26001.0"
 				},
 				{
+					"PackageIdentifier" : "Microsoft.VCLibs.14",
+					"Version" : "14.0.33519.0"
+				},
+				{
 					"PackageIdentifier" : "Microsoft.VCLibs.Desktop.14",
 					"Version" : "14.0.33728.0"
 				},
 				{
-					"PackageIdentifier" : "Microsoft.VCLibs.14",
-					"Version" : "14.0.33519.0"
+					"PackageIdentifier" : "Microsoft.VCRedist.2010.x64",
+					"Version" : "10.0.40219"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2010.x86",
+					"Version" : "10.0.40219"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2012.x86",
+					"Version" : "11.0.61030.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2013.x64",
+					"Version" : "12.0.40664.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2013.x86",
+					"Version" : "12.0.40664.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x64",
+					"Version" : "14.51.36231.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VCRedist.2015+.x86",
+					"Version" : "14.50.35719.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VisualStudio.Community",
+					"Version" : "18.10.3"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.VisualStudioCode",
+					"Version" : "1.147.0"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.WebDeploy",
+					"Version" : "10.0.9419"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.1.1",
@@ -340,15 +264,91 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.WindowsAppRuntime.2",
-					"Version" : "2.7.0.0"
+					"Version" : "2.7.2.0"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.WindowsTerminal",
 					"Version" : "1.25.3131.0"
 				},
 				{
-					"PackageIdentifier" : "JanDeDobbeleer.OhMyPosh",
-					"Version" : "29.4.1.0"
+					"PackageIdentifier" : "Microsoft.msmpi",
+					"Version" : "10.1.12498.52"
+				},
+				{
+					"PackageIdentifier" : "Microsoft.msodbcsql.17",
+					"Version" : "17.10.6.1"
+				},
+				{
+					"PackageIdentifier" : "Muse.MuseHub",
+					"Version" : "2.6.5.2120"
+				},
+				{
+					"PackageIdentifier" : "Musescore.Musescore",
+					"Version" : "4.5.2.251141402"
+				},
+				{
+					"PackageIdentifier" : "Notepad++.Notepad++",
+					"Version" : "8.9.2"
+				},
+				{
+					"PackageIdentifier" : "Nvidia.PhysX",
+					"Version" : "9.23.1019"
+				},
+				{
+					"PackageIdentifier" : "Obsidian.Obsidian",
+					"Version" : "1.11.7"
+				},
+				{
+					"PackageIdentifier" : "Ollama.Ollama",
+					"Version" : "0.40.22"
+				},
+				{
+					"PackageIdentifier" : "OpenJS.NodeJS.24",
+					"Version" : "24.14.0"
+				},
+				{
+					"PackageIdentifier" : "Oracle.JDK.17",
+					"Version" : "17.0.12.0"
+				},
+				{
+					"PackageIdentifier" : "Oracle.JDK.25",
+					"Version" : "25.0.5.0"
+				},
+				{
+					"PackageIdentifier" : "Oracle.MySQL",
+					"Version" : "9.1.0"
+				},
+				{
+					"PackageIdentifier" : "Oracle.MySQLWorkbench",
+					"Version" : "< 26.10.0.1"
+				},
+				{
+					"PackageIdentifier" : "Posit.RStudio",
+					"Version" : "2026.01.1+403"
+				},
+				{
+					"PackageIdentifier" : "RProject.R",
+					"Version" : "4.5.2"
+				},
+				{
+					"PackageIdentifier" : "Roblox.Roblox",
+					"Version" : "Unknown"
+				},
+				{
+					"PackageIdentifier" : "Veeam.VeeamAgent",
+					"Version" : "13.0.1.1009"
+				},
+				{
+					"PackageIdentifier" : "WiresharkFoundation.Wireshark",
+					"Version" : "4.6.8"
+				},
+				{
+					"PackageIdentifier" : "aSc.aScTimeTables",
+					"Version" : "2020"
+				},
+				{
+					"PackageIdentifier" : "logisim-evolution.logisim-evolution",
+					"Version" : "4.1.0"
 				}
 			],
 			"SourceDetails" : 
@@ -367,16 +367,16 @@
 					"Version" : "9.8.0"
 				},
 				{
-					"PackageIdentifier" : "XPDC2RH70K22MN",
-					"Version" : "1.0.9270"
+					"PackageIdentifier" : "XP99J3KP4XZ4VV",
+					"Version" : "7.2.5 (51704)"
 				},
 				{
 					"PackageIdentifier" : "XPDBZ4MPRKNN30",
-					"Version" : "141.0.6089.56"
+					"Version" : "141.0.6089.72"
 				},
 				{
-					"PackageIdentifier" : "XP99J3KP4XZ4VV",
-					"Version" : "7.1.9 (48550)"
+					"PackageIdentifier" : "XPDC2RH70K22MN",
+					"Version" : "1.0.9270"
 				}
 			],
 			"SourceDetails" : 
@@ -388,5 +388,5 @@
 			}
 		}
 	],
-	"WinGetVersion" : "1.29.380"
+	"WinGetVersion" : "1.30.320"
 }
