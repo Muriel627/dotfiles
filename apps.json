@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-13T08:00:08.801-00:00",
+	"CreationDate" : "2026-12-16T08:00:11.315-00:00",
 	"Sources" : 
 	[
 		{
@@ -72,7 +72,7 @@
 				},
 				{
 					"PackageIdentifier" : "Google.Chrome.EXE",
-					"Version" : "158.0.8127.108"
+					"Version" : "159.0.8154.107"
 				},
 				{
 					"PackageIdentifier" : "Intel.IntelDriverAndSupportAssistant",
@@ -148,7 +148,7 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.OneDrive",
-					"Version" : "26.213.1101.0009"
+					"Version" : "26.218.1108.0006"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.Outlook",
@@ -372,11 +372,11 @@
 				},
 				{
 					"PackageIdentifier" : "XPDBZ4MPRKNN30",
-					"Version" : "141.0.6089.72"
+					"Version" : "142.0.6098.36"
 				},
 				{
 					"PackageIdentifier" : "XPDC2RH70K22MN",
-					"Version" : "1.0.9270"
+					"Version" : "1.0.9273"
 				}
 			],
 			"SourceDetails" : 
