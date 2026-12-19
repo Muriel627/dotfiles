@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-16T08:00:11.315-00:00",
+	"CreationDate" : "2026-12-19T08:00:11.544-00:00",
 	"Sources" : 
 	[
 		{
@@ -16,7 +16,7 @@
 				},
 				{
 					"PackageIdentifier" : "Brave.Brave",
-					"Version" : "159.1.101.63"
+					"Version" : "159.1.101.67"
 				},
 				{
 					"PackageIdentifier" : "CPUID.CPU-Z",
@@ -72,7 +72,7 @@
 				},
 				{
 					"PackageIdentifier" : "Google.Chrome.EXE",
-					"Version" : "159.0.8154.107"
+					"Version" : "159.0.8154.110"
 				},
 				{
 					"PackageIdentifier" : "Intel.IntelDriverAndSupportAssistant",
@@ -100,7 +100,7 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.365Copilot",
-					"Version" : "159.0.4402.55"
+					"Version" : "159.0.4402.72"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.AppInstaller",
@@ -140,7 +140,7 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.Edge",
-					"Version" : "159.0.4402.55"
+					"Version" : "159.0.4402.72"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.GameInput",
@@ -268,7 +268,7 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.WindowsTerminal",
-					"Version" : "1.25.3131.0"
+					"Version" : "1.25.3521.0"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.msmpi",
@@ -300,7 +300,7 @@
 				},
 				{
 					"PackageIdentifier" : "Ollama.Ollama",
-					"Version" : "0.40.22"
+					"Version" : "0.40.23"
 				},
 				{
 					"PackageIdentifier" : "OpenJS.NodeJS.24",
