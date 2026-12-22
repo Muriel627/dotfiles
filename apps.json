@@ -1,6 +1,6 @@
 {
 	"$schema" : "https://aka.ms/winget-packages.schema.2.0.json",
-	"CreationDate" : "2026-12-21T08:00:05.540-00:00",
+	"CreationDate" : "2026-12-22T08:00:10.036-00:00",
 	"Sources" : 
 	[
 		{
@@ -12,7 +12,7 @@
 				},
 				{
 					"PackageIdentifier" : "Bitdefender.Bitdefender",
-					"Version" : "27.1.1.53"
+					"Version" : "27.1.1.62"
 				},
 				{
 					"PackageIdentifier" : "Brave.Brave",
@@ -72,7 +72,7 @@
 				},
 				{
 					"PackageIdentifier" : "Google.Chrome.EXE",
-					"Version" : "159.0.8154.110"
+					"Version" : "159.0.8154.113"
 				},
 				{
 					"PackageIdentifier" : "Intel.IntelDriverAndSupportAssistant",
@@ -140,7 +140,7 @@
 				},
 				{
 					"PackageIdentifier" : "Microsoft.Edge",
-					"Version" : "159.0.4402.72"
+					"Version" : "159.0.4402.78"
 				},
 				{
 					"PackageIdentifier" : "Microsoft.GameInput",
@@ -372,7 +372,7 @@
 				},
 				{
 					"PackageIdentifier" : "XPDBZ4MPRKNN30",
-					"Version" : "142.0.6098.36"
+					"Version" : "142.0.6098.52"
 				},
 				{
 					"PackageIdentifier" : "XPDC2RH70K22MN",
